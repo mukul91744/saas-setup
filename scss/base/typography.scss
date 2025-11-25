@@ -1,0 +1,6 @@
+@use "../abstracts" as abstracts;
+
+h1 {
+  font-size: abstracts.$font-xl;
+  color: abstracts.$primary;
+}

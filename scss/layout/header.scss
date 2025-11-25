@@ -1,0 +1,12 @@
+@use "../abstracts" as abstracts;
+.wrapper {
+  @include abstracts.center;
+  ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+  }
+}
+header {
+  padding-block: 10px;
+}
